@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>冬韵寻雅 悦见清谷 · 泰康之家·大清谷「清谷冬暖宴」私享会邀请函</title>
+<meta name="description" content="2027年1月6日（周三）09:30–13:40 · 招行解放支行专车往返 · 大清谷游园暨小清谷清谷冬暖宴，诚邀拨冗莅临！">
+<meta property="og:type" content="website">
+<meta property="og:title" content="冬韵寻雅 悦见清谷 · 泰康之家·大清谷「清谷冬暖宴」私享会邀请函">
+<meta property="og:description" content="2027年1月6日（周三）09:30–13:40 · 招行解放支行专车往返 · 大清谷游园暨小清谷清谷冬暖宴，诚邀拨冗莅临！">
+<meta property="og:image" content="https://asdfas988.github.io/daqinggu-dongnuanyan/share_thumb.jpg">
+<meta property="og:url" content="https://asdfas988.github.io/daqinggu-dongnuanyan/">
+<link rel="icon" type="image/jpeg" href="share_thumb.jpg">
+<style>
+  @font-face {
+    font-family: 'TKSerif';
+    src: url('tk_serif.woff2') format('woff2');
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'TKSans';
+    src: url('tk_sans.woff2') format('woff2');
+    font-weight: 200 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --paper: #F4EDE2;
+    --paper-soft: rgba(255, 252, 246, 0.78);
+    --brown-deep: #4F331C;
+    --brown-title: #694426;
+    --brown-warm: #8A6542;
+    --brown-body: #584434;
+    --brown-muted: #7E6855;
+    --gold: #C29A67;
+    --seal-red: #9E3329;
+    --font-serif: 'TKSerif', 'Noto Serif SC', 'Songti SC', 'STSong', serif;
+    --font-sans: 'TKSans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  html {
+    width: 100%;
+    scroll-snap-type: y mandatory;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+    background: #1C1612;
+  }
+
+  body {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: clip;
+    background: #1C1612;
+    color: var(--brown-body);
+    font-family: var(--font-serif);
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+
+  /* Fixed Centered Mobile Stage Backdrop (Paper + Petals + Border) */
+  .stage-backdrop {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 460px;
+    background: var(--paper);
+    overflow: hidden;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.55);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Ambient rice-paper base layers */
+  .paper-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 90% 50% at 50% 0%, rgba(255, 250, 240, 0.55) 0%, transparent 70%),
+      url('bg_xuanzhi.jpg') no-repeat center top / cover;
+    opacity: 0.92;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .paper-bg-soft {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(244, 237, 226, 0.58) 0%, rgba(244, 237, 226, 0.78) 48%, rgba(244, 237, 226, 0.45) 100%);
+    pointer-events: none;
+    z-index: 1;
+    transition: opacity 0.6s ease;
+  }
+  .stage-backdrop[data-page="0"] .paper-bg-soft { opacity: 0.25; }
+
+  /* Delicate outer border frame */
+  .outer-frame {
+    position: fixed;
+    top: 10px;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 20px);
+    max-width: 440px;
+    border: 1px solid rgba(182, 142, 92, 0.30);
+    pointer-events: none;
+    z-index: 20;
+  }
+  .outer-frame::after {
+    content: "";
+    position: absolute;
+    inset: 3px;
+    border: 0.5px solid rgba(182, 142, 92, 0.16);
+  }
+
+  /* Drifting plum petals canvas */
+  #petalCanvas {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 460px;
+    height: 100vh;
+    height: 100dvh;
+    pointer-events: none;
+    z-index: 15;
+  }
+
+  /* Fixed Floating Controls Layer */
+  .stage-ui {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 460px;
+    pointer-events: none;
+    z-index: 30;
+  }
+
+  /* Floating Top-Right Music Button (keep hitbox stationary; spin only inner SVG) */
+  .music-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 250, 242, 0.90);
+    border: 1.3px solid rgba(182, 139, 84, 0.65);
+    box-shadow: 0 3px 12px rgba(91, 59, 33, 0.16);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    pointer-events: auto;
+    color: var(--brown-title);
+    transition: transform 0.18s ease, opacity 0.2s ease;
+  }
+  .music-btn:active {
+    transform: scale(0.92);
+  }
+  .music-btn.playing svg {
+    animation: spinDisc 7s linear infinite;
+  }
+  .music-btn.paused::after {
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 1.6px;
+    background: var(--seal-red);
+    transform: rotate(-45deg);
+    border-radius: 2px;
+  }
+  @keyframes spinDisc {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* Right vertical dot indicator */
+  .nav-dots {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    pointer-events: auto;
+  }
+  .nav-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 99px;
+    background: rgba(138, 101, 66, 0.34);
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.35s ease;
+  }
+  .nav-dot.active {
+    height: 18px;
+    background: var(--seal-red);
+  }
+
+  /* Desktop side prev/next helper (visible only on wide screens outside the 460px frame) */
+  .pc-nav {
+    display: none;
+  }
+  @media (min-width: 640px) {
+    .pc-nav {
+      position: fixed;
+      left: calc(50% + 248px);
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      z-index: 35;
+    }
+    .pc-nav-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(194, 154, 103, 0.45);
+      background: rgba(244, 237, 226, 0.12);
+      color: #E7D5BC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .pc-nav-btn:hover:not(:disabled) {
+      background: rgba(194, 154, 103, 0.28);
+      border-color: #D7B482;
+      color: #FFF7EB;
+      transform: scale(1.06);
+    }
+    .pc-nav-btn:disabled {
+      opacity: 0.28;
+      cursor: default;
+    }
+    .pc-page-num {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      color: rgba(231, 213, 188, 0.75);
+    }
+  }
+
+  /* Bottom Swipe Hint */
+  .swipe-hint {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    color: var(--brown-warm);
+    font-size: 10.8px;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    opacity: 0.85;
+    cursor: pointer;
+    pointer-events: auto;
+    background: transparent;
+    border: none;
+    padding: 4px 14px;
+    font-family: var(--font-sans);
+    transition: opacity 0.4s ease;
+  }
+  .swipe-hint.hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .swipe-chevron {
+    animation: floatCue 1.8s ease-in-out infinite;
+  }
+  @keyframes floatCue {
+    0%, 100% { transform: translateY(-2px); opacity: 0.45; }
+    50% { transform: translateY(4px); opacity: 1; }
+  }
+
+  /* Native Scrollable Vertical Slides Track */
+  .slides-track {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    margin: 0 auto;
+    z-index: 5;
+  }
+
+  .slide {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 24px 26px 52px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  /* Staggered Reveal Engine (Progressive Enhancement: fully visible if JS is disabled) */
+  .js-anim .slide .anim {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .js-anim .slide.visible .anim,
+  .js-anim .slide.active .anim {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .js-anim .slide.visible .d1, .js-anim .slide.active .d1 { transition-delay: 0.04s; }
+  .js-anim .slide.visible .d2, .js-anim .slide.active .d2 { transition-delay: 0.12s; }
+  .js-anim .slide.visible .d3, .js-anim .slide.active .d3 { transition-delay: 0.20s; }
+  .js-anim .slide.visible .d4, .js-anim .slide.active .d4 { transition-delay: 0.28s; }
+  .js-anim .slide.visible .d5, .js-anim .slide.active .d5 { transition-delay: 0.36s; }
+  .js-anim .slide.visible .d6, .js-anim .slide.active .d6 { transition-delay: 0.44s; }
+  .js-anim .slide.visible .d7, .js-anim .slide.active .d7 { transition-delay: 0.52s; }
+
+  /* ==================== PAGE 1: COVER ==================== */
+  .s1 { justify-content: space-between; padding-top: 22px; padding-bottom: 68px; }
+  .s1-logo img { height: 42px; width: auto; display: block; }
+  .s1-center { text-align: center; margin-top: 8px; }
+  .seal-badge {
+    display: inline-block;
+    padding: 3px 13px;
+    border: 1px solid rgba(158, 51, 41, 0.72);
+    color: var(--seal-red);
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+    border-radius: 2px;
+    background: rgba(158, 51, 41, 0.05);
+    margin-bottom: 16px;
+  }
+  .cover-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--brown-title);
+    letter-spacing: 0.20em;
+    padding-left: 0.20em;
+    line-height: 1.36;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 12px rgba(244, 237, 226, 0.95);
+  }
+  .cover-sub {
+    font-size: 13.2px;
+    font-weight: 400;
+    color: var(--brown-warm);
+    letter-spacing: 0.08em;
+    margin-bottom: 18px;
+  }
+  .cover-poem {
+    font-family: var(--font-serif);
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--brown-muted);
+    letter-spacing: 0.20em;
+    line-height: 1.96;
+    margin-bottom: 20px;
+  }
+  .cover-meta {
+    background: rgba(255, 252, 246, 0.72);
+    border-top: 1px solid rgba(194, 154, 103, 0.52);
+    border-bottom: 1px solid rgba(194, 154, 103, 0.52);
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    backdrop-filter: blur(4px);
+  }
+  .cm-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 12.6px;
+    line-height: 1.5;
+    color: var(--brown-deep);
+  }
+  .cm-ico {
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+    border: 1px solid var(--gold);
+    background: rgba(255, 250, 242, 0.9);
+    color: #9A6F3E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .cm-row strong {
+    font-weight: 600;
+    color: var(--brown-deep);
+    letter-spacing: 0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+  .cm-sub {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 11.8px;
+    font-weight: 400;
+    color: var(--brown-muted);
+    letter-spacing: 0.03em;
+    margin-top: 2px;
+  }
+
+  .s1-host {
+    text-align: center;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--brown-muted);
+    letter-spacing: 0.16em;
+    opacity: 0.88;
+  }
+
+  /* COMMON SECTION HEAD */
+  .sec-hd { text-align: center; margin-bottom: 16px; }
+  .sec-kicker {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    color: var(--gold);
+    margin-bottom: 5px;
+    font-family: var(--font-sans);
+  }
+  .sec-title {
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--brown-title);
+    letter-spacing: 0.20em;
+    padding-left: 0.20em;
+    margin-bottom: 6px;
+  }
+  .scroll-divider { display: block; margin: 0 auto; max-width: 100%; }
+
+  /* ==================== PAGE 2: TIMELINE ==================== */
+  .timeline {
+    position: relative;
+    padding: 4px 0 4px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 19px;
+    top: 16px;
+    bottom: 16px;
+    width: 1px;
+    background: linear-gradient(180deg, rgba(194, 154, 103, 0.2), rgba(194, 154, 103, 0.7), rgba(194, 154, 103, 0.2));
+  }
+  .tl-item {
+    position: relative;
+    padding-left: 22px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: 1px;
+    top: 10px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #B88B54;
+    box-shadow: 0 0 0 3.5px rgba(184, 139, 84, 0.20);
+  }
+  .tl-card {
+    background: rgba(255, 253, 248, 0.80);
+    border: 1px solid rgba(194, 154, 103, 0.36);
+    border-radius: 8px;
+    padding: 9px 13px;
+    box-shadow: 0 4px 14px rgba(91, 59, 33, 0.06);
+  }
+  .tl-time {
+    font-family: var(--font-sans);
+    font-size: 12.2px;
+    font-weight: 600;
+    color: var(--seal-red);
+    letter-spacing: 0.06em;
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 3px;
+  }
+  .tl-main {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--brown-deep);
+    letter-spacing: 0.06em;
+    margin-bottom: 3px;
+  }
+  .tl-sub {
+    font-family: var(--font-sans);
+    font-size: 11.8px;
+    font-weight: 400;
+    color: var(--brown-muted);
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+
+  /* ==================== PAGE 3: MENU SCROLL ==================== */
+  .menu-scroll {
+    background: rgba(255, 253, 248, 0.88);
+    border: 1px solid rgba(193, 156, 108, 0.62);
+    padding: 7px;
+    box-shadow: 0 10px 26px rgba(91, 59, 33, 0.10);
+  }
+  .menu-inner {
+    border: 1px solid rgba(193, 156, 108, 0.34);
+    padding: 13px 14px 11px;
+  }
+  .menu-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding-bottom: 9px;
+    margin-bottom: 10px;
+    border-bottom: 1px dashed rgba(193, 156, 108, 0.45);
+  }
+  .m-seal {
+    padding: 2px 7px;
+    border: 1px solid rgba(158, 51, 41, 0.78);
+    color: var(--seal-red);
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    border-radius: 2px;
+  }
+  .m-ht {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--brown-deep);
+    letter-spacing: 0.14em;
+  }
+  .m-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .m-row {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: 10px;
+    align-items: baseline;
+  }
+  .m-cat {
+    font-size: 12.2px;
+    font-weight: 500;
+    color: var(--brown-title);
+    letter-spacing: 0.18em;
+    text-align: center;
+    border-right: 1px solid rgba(193, 156, 108, 0.52);
+    padding-right: 4px;
+  }
+  .m-val {
+    font-size: 13.4px;
+    font-weight: 400;
+    color: var(--brown-deep);
+    letter-spacing: 0.06em;
+    line-height: 1.56;
+  }
+  .hot-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 10px;
+    font-size: 12.8px;
+    font-weight: 400;
+    color: var(--brown-deep);
+    letter-spacing: 0.05em;
+    line-height: 1.56;
+  }
+  .hot-grid div { display: flex; align-items: center; gap: 5px; }
+  .hot-grid div::before {
+    content: "";
+    width: 3.5px;
+    height: 3.5px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+  .m-note {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px dashed rgba(193, 156, 108, 0.38);
+    text-align: center;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--brown-muted);
+    letter-spacing: 0.08em;
+  }
+  .menu-blurb {
+    margin-top: 12px;
+    font-size: 12.6px;
+    font-weight: 400;
+    line-height: 1.84;
+    color: var(--brown-body);
+    text-align: justify;
+    text-indent: 2em;
+    letter-spacing: 0.04em;
+  }
+
+  /* ==================== PAGE 4: DAQINGGU GALLERY ==================== */
+  .hero-pic {
+    padding: 5px 5px 0;
+    background: rgba(255, 253, 249, 0.92);
+    border: 1px solid rgba(193, 156, 108, 0.55);
+    box-shadow: 0 8px 22px rgba(91, 59, 33, 0.12);
+    margin-bottom: 9px;
+    overflow: hidden;
+  }
+  .pic-viewport {
+    overflow: hidden;
+    width: 100%;
+    height: 185px;
+  }
+  .hero-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 58%;
+    display: block;
+    transform: scale(1);
+    transition: transform 8s ease-out;
+  }
+  .slide.visible .hero-pic img,
+  .slide.active .hero-pic img {
+    transform: scale(1.08);
+  }
+  .pic-cap {
+    text-align: center;
+    font-family: var(--font-sans);
+    font-size: 10.8px;
+    font-weight: 400;
+    color: var(--brown-muted);
+    letter-spacing: 0.08em;
+    padding: 5px 4px 6px;
+  }
+  .sub-pics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    margin-bottom: 12px;
+  }
+  .sub-pic {
+    padding: 4px 4px 0;
+    background: rgba(255, 253, 249, 0.92);
+    border: 1px solid rgba(193, 156, 108, 0.50);
+    box-shadow: 0 5px 14px rgba(91, 59, 33, 0.09);
+  }
+  .sub-pic img {
+    width: 100%;
+    height: 102px;
+    object-fit: cover;
+    display: block;
+  }
+  .sub-pic .pic-cap {
+    font-size: 10.5px;
+    letter-spacing: 0.05em;
+    padding: 4px 2px 5px;
+  }
+  .dqg-text {
+    font-size: 12.8px;
+    font-weight: 400;
+    line-height: 1.86;
+    color: var(--brown-body);
+    text-align: justify;
+    text-indent: 2em;
+    letter-spacing: 0.04em;
+  }
+
+  /* ==================== PAGE 5: OUTRO & CMB RM GUIDE ==================== */
+  .s5 { justify-content: center; gap: 13px; text-align: center; }
+  .outro-seal {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto 2px;
+    border: 1.2px solid rgba(158, 51, 41, 0.78);
+    border-radius: 4px;
+    color: var(--seal-red);
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.22;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 0.08em;
+    background: rgba(158, 51, 41, 0.05);
+  }
+  .outro-title {
+    font-family: var(--font-serif);
+    font-size: 23px;
+    font-weight: 600;
+    color: var(--brown-title);
+    letter-spacing: 0.14em;
+    padding-left: 0.14em;
+    line-height: 1.44;
+  }
+  .info-card {
+    background: rgba(255, 253, 248, 0.85);
+    border: 1px solid rgba(193, 156, 108, 0.55);
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 8px 22px rgba(91, 59, 33, 0.08);
+  }
+  .ic-row {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed rgba(193, 156, 108, 0.35);
+  }
+  .ic-row:last-child { padding-bottom: 0; border-bottom: none; }
+  .ic-lbl {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--brown-warm);
+    letter-spacing: 0.10em;
+  }
+  .ic-val {
+    font-size: 13.6px;
+    font-weight: 600;
+    color: var(--brown-deep);
+    line-height: 1.5;
+    letter-spacing: 0.03em;
+    font-variant-numeric: tabular-nums;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+  .ic-sub {
+    font-family: var(--font-sans);
+    font-size: 11.8px;
+    font-weight: 400;
+    color: var(--brown-muted);
+    line-height: 1.5;
+    margin-top: 2px;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+  .copy-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 6px;
+    padding: 5px 12px;
+    font-family: var(--font-sans);
+    font-size: 11.5px;
+    color: var(--brown-title);
+    background: rgba(244, 237, 226, 0.92);
+    border: 1px solid rgba(182, 139, 84, 0.58);
+    border-radius: 99px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .copy-btn:active {
+    transform: scale(0.96);
+  }
+  .copy-btn.copied {
+    background: rgba(158, 51, 41, 0.10);
+    border-color: var(--seal-red);
+    color: var(--seal-red);
+  }
+  .addr-manual-box {
+    display: none;
+    margin-top: 7px;
+  }
+  .addr-manual-box.show,
+  html:not(.js-anim) .addr-manual-box {
+    display: block;
+  }
+  .nojs-tip {
+    display: none;
+    margin-top: 4px;
+    font-family: var(--font-sans);
+    font-size: 10.5px;
+    color: var(--brown-muted);
+    opacity: 0.85;
+  }
+  html:not(.js-anim) .nojs-tip {
+    display: block;
+  }
+  .addr-manual-input {
+    width: 100%;
+    padding: 6px 10px;
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: var(--brown-deep);
+    background: #FFFDF8;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    outline: none;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+  .rm-card {
+    background: linear-gradient(135deg, rgba(158, 51, 41, 0.07) 0%, rgba(194, 154, 103, 0.14) 100%);
+    border: 1px solid rgba(158, 51, 41, 0.28);
+    border-radius: 10px;
+    padding: 13px 16px;
+  }
+  .rm-tag {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 10.5px;
+    font-weight: 500;
+    color: #FFFFFF;
+    background: var(--seal-red);
+    padding: 2px 11px;
+    border-radius: 99px;
+    letter-spacing: 0.14em;
+    margin-bottom: 6px;
+  }
+  .rm-txt {
+    font-size: 13.6px;
+    font-weight: 500;
+    color: var(--brown-deep);
+    line-height: 1.7;
+    letter-spacing: 0.05em;
+  }
+  .outro-foot {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--brown-muted);
+    letter-spacing: 0.16em;
+    opacity: 0.88;
+    margin-top: 2px;
+  }
+
+  /* Compact vertical spacing for shorter viewports (iPhone SE, WeChat bars, 150% DPI laptops) */
+  @media (max-height: 730px) {
+    .slide { padding: 16px 22px 48px; }
+    .s1 { padding-top: 16px; padding-bottom: 58px; }
+    .s1-logo img { height: 34px; }
+    .seal-badge { margin-bottom: 10px; font-size: 11px; }
+    .cover-title { font-size: 30px; margin-bottom: 6px; }
+    .cover-sub { font-size: 13px; margin-bottom: 12px; }
+    .cover-poem { font-size: 14px; line-height: 1.72; margin-bottom: 14px; }
+    .cover-meta { padding: 10px 13px; gap: 8px; }
+    .cm-row { font-size: 12.5px; }
+    .sec-hd { margin-bottom: 10px; }
+    .sec-title { font-size: 22px; margin-bottom: 4px; }
+    .timeline { gap: 8px; }
+    .tl-card { padding: 7px 11px; }
+    .tl-time { font-size: 12px; }
+    .tl-main { font-size: 14px; }
+    .tl-sub { font-size: 11.2px; line-height: 1.38; }
+    .menu-inner { padding: 10px 12px 9px; }
+    .menu-top { padding-bottom: 6px; margin-bottom: 7px; }
+    .m-list { gap: 6px; }
+    .m-val { font-size: 12.8px; }
+    .hot-grid { font-size: 12px; gap: 3px 8px; line-height: 1.44; }
+    .m-note { margin-top: 7px; padding-top: 6px; font-size: 11px; }
+    .menu-blurb { margin-top: 8px; font-size: 11.8px; line-height: 1.62; }
+    .pic-viewport { height: 150px; }
+    .sub-pic img { height: 84px; }
+    .dqg-text { font-size: 12px; line-height: 1.65; }
+    .s5 { gap: 9px; }
+    .outro-seal { width: 38px; height: 38px; font-size: 12px; margin-bottom: 0; }
+    .outro-title { font-size: 21px; line-height: 1.32; }
+    .info-card { padding: 11px 13px; gap: 7px; }
+    .ic-row { padding-bottom: 6px; }
+    .ic-val { font-size: 13px; }
+    .ic-sub { font-size: 11.2px; }
+    .copy-btn { margin-top: 4px; padding: 3px 10px; font-size: 11px; }
+    .rm-card { padding: 10px 13px; }
+    .rm-tag { margin-bottom: 4px; font-size: 10.5px; }
+    .rm-txt { font-size: 12.8px; line-height: 1.5; }
+    .swipe-hint { bottom: 10px; }
+  }
+
+  /* Toast */
+  .toast {
+    position: absolute;
+    bottom: 64px;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    background: rgba(58, 39, 24, 0.92);
+    color: #FFF7E8;
+    font-family: var(--font-sans);
+    font-size: 12.5px;
+    line-height: 1.45;
+    text-align: center;
+    width: max-content;
+    max-width: calc(100% - 36px);
+    padding: 8px 18px;
+    border-radius: 99px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 40;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- Fixed Centered Paper Backdrop -->
+<div class="stage-backdrop" id="stageBackdrop" data-page="0" aria-hidden="true">
+  <div class="paper-bg"></div>
+  <div class="paper-bg-soft"></div>
+</div>
+<canvas id="petalCanvas" aria-hidden="true"></canvas>
+<div class="outer-frame" aria-hidden="true"></div>
+
+<!-- Fixed Controls Layer (Music, Dots, Swipe Cue, Toast) -->
+<div class="stage-ui" id="stage" data-page="0">
+  <audio id="bgm" src="bgm_songyun.mp3" loop preload="auto" playsinline webkit-playsinline></audio>
+  <button class="music-btn paused" id="musicBtn" type="button" aria-label="背景音乐开关" title="开启/关闭背景音乐">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+    </svg>
+  </button>
+
+  <nav class="nav-dots" id="navDots" aria-label="页面导航">
+    <button class="nav-dot active" type="button" data-idx="0" aria-label="第1页"></button>
+    <button class="nav-dot" type="button" data-idx="1" aria-label="第2页"></button>
+    <button class="nav-dot" type="button" data-idx="2" aria-label="第3页"></button>
+    <button class="nav-dot" type="button" data-idx="3" aria-label="第4页"></button>
+    <button class="nav-dot" type="button" data-idx="4" aria-label="第5页"></button>
+  </nav>
+
+  <button class="swipe-hint" id="swipeHint" type="button" aria-label="翻到下一页">
+    <span>下滑 / 点击翻页</span>
+    <svg class="swipe-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+  </button>
+
+  <div class="toast" id="toast">已复制地址：杭州市西湖区清谷路333号</div>
+</div>
+
+<!-- Desktop Side Prev/Next Navigation (hidden on mobile) -->
+<div class="pc-nav" aria-label="翻页控制">
+  <button class="pc-nav-btn" id="pcPrev" type="button" title="上一页" aria-label="上一页" disabled>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+  <span class="pc-page-num" id="pcPageNum">1 / 5</span>
+  <button class="pc-nav-btn" id="pcNext" type="button" title="下一页" aria-label="下一页">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+  </button>
+</div>
+
+<!-- 5 Vertically Stacked Full-Screen Slides (Native Scroll Snap) -->
+<main class="slides-track" id="track">
+
+  <!-- PAGE 1: COVER -->
+  <section class="slide s1 active visible" data-idx="0">
+    <div class="s1-logo anim d1">
+      <img src="tk30_logo.png" alt="泰康30 三十而立 向善而新">
+    </div>
+
+    <div class="s1-center">
+      <div class="seal-badge anim d2">冬韵私享 · 贵宾专场</div>
+      <h1 class="cover-title anim d3">冬韵寻雅<br>悦见清谷</h1>
+      <div class="cover-sub anim d4">——泰康之家·大清谷「清谷冬暖宴」私享会</div>
+      <div class="cover-poem anim d5">茶山环翠 · 溪谷寻幽<br>慢赏大师建筑 · 共赴冬日雅宴</div>
+
+      <div class="cover-meta anim d6">
+        <div class="cm-row">
+          <div class="cm-ico">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div>
+            <strong>2027年1月6日（周三）09:30 — 13:40</strong>
+            <span class="cm-sub">招商银行解放支行集合 · 全程大巴专车往返</span>
+          </div>
+        </div>
+        <div class="cm-row">
+          <div class="cm-ico">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <strong>泰康之家·大清谷（游园）· 小清谷餐厅（午宴）</strong>
+            <span class="cm-sub">杭州市西湖区清谷路333号（西湖龙坞茶谷）</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="s1-host anim d7">泰康人寿浙江分公司 · 招商银行解放支行 敬邀</div>
+  </section>
+
+  <!-- PAGE 2: SCHEDULE -->
+  <section class="slide s2" data-idx="1">
+    <div class="sec-hd anim d1">
+      <div class="sec-kicker">EVENT SCHEDULE</div>
+      <h2 class="sec-title">活动流程</h2>
+      <svg class="scroll-divider" width="260" height="14" viewBox="0 0 440 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 9H156" stroke="#C5A276" stroke-width="1.2" stroke-opacity="0.72"/><path d="M284 9H428" stroke="#C5A276" stroke-width="1.2" stroke-opacity="0.72"/><circle cx="10" cy="9" r="2.4" fill="#C5A276" fill-opacity="0.78"/><circle cx="430" cy="9" r="2.4" fill="#C5A276" fill-opacity="0.78"/><path d="M164 9C172 3 182 3 190 9C198 15 208 15 216 9C220 6 220 12 224 9C232 3 242 3 250 9C258 15 268 15 276 9" stroke="#B68B56" stroke-width="1.6" stroke-linecap="round" fill="none"/><rect x="216.5" y="5.5" width="7" height="7" transform="rotate(45 220 9)" fill="#B68B56" fill-opacity="0.25" stroke="#B68B56" stroke-width="1.3"/></svg>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item anim d2">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-time">09:30</div>
+          <div class="tl-main">解放支行集合，大巴专车出发</div>
+          <div class="tl-sub">签到登车，约30分钟车程直达西湖龙坞桃花源</div>
+        </div>
+      </div>
+      <div class="tl-item anim d3">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-time">10:00 — 11:00</div>
+          <div class="tl-main">泰康之家·大清谷游园参观</div>
+          <div class="tl-sub">十点准点入园，漫步茶山溪谷，品鉴隈研吾大师建筑与活力空间</div>
+        </div>
+      </div>
+      <div class="tl-item anim d4">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-time">11:00 — 11:30</div>
+          <div class="tl-main">餐前医养财富专题分享</div>
+          <div class="tl-sub">30分钟私享交流，聚焦长寿时代财富规划与重疾绿通权益解读</div>
+        </div>
+      </div>
+      <div class="tl-item anim d5">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-time">11:30 — 13:00</div>
+          <div class="tl-main">小清谷餐厅 · 尊享清谷冬暖宴</div>
+          <div class="tl-sub">品鉴主厨臻备冬日浙味暖宴，围桌雅叙与自由沟通交流</div>
+        </div>
+      </div>
+      <div class="tl-item anim d6">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-time">13:10</div>
+          <div class="tl-main">大巴专车愉快返程</div>
+          <div class="tl-sub">预计 13:40 左右抵达解放支行，圆满结束清谷暖冬之旅</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 3: WINTER FEAST MENU -->
+  <section class="slide s3" data-idx="2">
+    <div class="sec-hd anim d1">
+      <div class="sec-kicker">WINTER BANQUET MENU</div>
+      <h2 class="sec-title">清谷冬暖宴</h2>
+      <svg class="scroll-divider" width="260" height="14" viewBox="0 0 440 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 9H156" stroke="#C5A276" stroke-width="1.2" stroke-opacity="0.72"/><path d="M284 9H428" stroke="#C5A276" stroke-width="1.2" stroke-opacity="0.72"/><circle cx="10" cy="9" r="2.4" fill="#C5A276" fill-opacity="0.78"/><circle cx="430" cy="9" r="2.4" fill="#C5A276" fill-opacity="0.78"/><path d="M164 9C172 3 182 3 190 9C198 15 208 15 216 9C220 6 220 12 224 9C232 3 242 3 250 9C258 15 268 15 276 9" stroke="#B68B56" stroke-width="1.6" stroke-linecap="round" fill="none"/><rect x="216.5" y="5.5" width="7" height="7" transform="rotate(45 220 9)" fill="#B68B56" fill-opacity="0.25" stroke="#B68B56" stroke-width="1.3"/></svg>
+    </div>
+
+    <div class="menu-scroll anim d2">
+      <div class="menu-inner">
+        <div class="menu-top">
+          <span class="m-seal">冬韵雅宴</span>
+          <span class="m-ht">小清谷 · 臻选菜单</span>
+        </div>
+        <div class="m-list">
+          <div class="m-row anim d3">
+            <div class="m-cat">冷碟</div>
+            <div class="m-val">清谷迎宾四美碟</div>
+          </div>
+          <div class="m-row anim d3">
+            <div class="m-cat">汤羹</div>
+            <div class="m-val">清谷药王煲唐骨</div>
+          </div>
+          <div class="m-row anim d4">
+            <div class="m-cat">热菜</div>
+            <div class="hot-grid">
+              <div>藤椒油爆大明虾</div>
+              <div>葱油本地大白条</div>
+              <div>八头鲍仔焖猪手</div>
+              <div>私房元宝蛋烧肉</div>
+              <div>桂味干焗富贵鸡</div>
+              <div>玉葱杭椒爆牛柳</div>
+              <div>干煸浙江北双宝</div>
+              <div>海味一点红萝卜</div>
+              <div>一品碎炒龙游干</div>
+              <div>茶油拍蒜炒菠菜</div>
+            </div>
+          </div>
+          <div class="m-row anim d5">
+            <div class="m-cat">主食</div>
+            <div class="m-val">笋干菜阳春汤面</div>
+          </div>
+          <div class="m-row anim d5">
+            <div class="m-cat">点心</div>
+            <div class="m-val">红酒酿桂花圆子</div>
+          </div>
+          <div class="m-row anim d6">
+            <div class="m-cat">果饮</div>
+            <div class="m-val">江南时令鲜果盘 · 精选佐餐饮品</div>
+          </div>
+        </div>
+        <div class="m-note">赏味地点：小清谷餐厅 · 甄选冬日温补浙味珍馐</div>
+      </div>
+    </div>
+
+    <p class="menu-blurb anim d6">
+      游园赏景之余，移步毗邻小清谷餐厅共赴冬日雅宴。以药王煲唐骨温润开席，配以十道江南热肴、阳春汤面与红酒酿桂花圆子，在清谷暖意中围桌雅叙。
+    </p>
+  </section>
+
+  <!-- PAGE 4: DAQINGGU REAL PHOTO GALLERY -->
+  <section class="slide s4" data-idx="3">
+    <div class="sec-hd anim d1">
+      <div class="sec-kicker">TAIKANG COMMUNITY · DAQINGGU</div>
+      <h2 class="sec-title">泰康之家·大清谷</h2>
+      <svg class="scroll-divider" width="260" height="14" viewBox="0 0 440 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 9H156" stroke="#C5A276" stroke-width="1.2" stroke-opacity="0.72"/><path d="M284 9H428" stroke="#C5A276" stroke-width="1.2" stroke-opacity="0.72"/><circle cx="10" cy="9" r="2.4" fill="#C5A276" fill-opacity="0.78"/><circle cx="430" cy="9" r="2.4" fill="#C5A276" fill-opacity="0.78"/><path d="M164 9C172 3 182 3 190 9C198 15 208 15 216 9C220 6 220 12 224 9C232 3 242 3 250 9C258 15 268 15 276 9" stroke="#B68B56" stroke-width="1.6" stroke-linecap="round" fill="none"/><rect x="216.5" y="5.5" width="7" height="7" transform="rotate(45 220 9)" fill="#B68B56" fill-opacity="0.25" stroke="#B68B56" stroke-width="1.3"/></svg>
+    </div>
+
+    <div class="hero-pic anim d2">
+      <div class="pic-viewport">
+        <img src="dqg_real_hero.jpg" alt="泰康之家大清谷茶山建筑实景">
+      </div>
+      <div class="pic-cap">泰康之家·大清谷 · 茶园环抱山谷建筑实景</div>
+    </div>
+
+    <div class="sub-pics anim d3">
+      <div class="sub-pic">
+        <img src="dqg_real_stream.jpg" alt="隈研吾南宋美学溪石庭院">
+        <div class="pic-cap">隈研吾设计 · 溪石庭院</div>
+      </div>
+      <div class="sub-pic">
+        <img src="dqg_real_water.jpg" alt="静水映廊活力空间">
+        <div class="pic-cap">隐世桃源 · 静水映廊</div>
+      </div>
+    </div>
+
+    <p class="dqg-text anim d4">
+      泰康之家·大清谷坐落于杭州西湖龙坞，茶园环绕、山林叠翠，被誉为西子湖畔的“享老桃花源”。园区由国际建筑大师隈研吾执笔设计，融合南宋美学与现代适老化建筑，践行“一个社区、一家医院”医养融合模式，内设一级综合医院（医保定点）并搭建三甲绿色转诊通道，打造长三角品质享老标杆。
+    </p>
+  </section>
+
+  <!-- PAGE 5: OUTRO & CMB RM CONTACT GUIDE -->
+  <section class="slide s5" data-idx="4">
+    <div class="outro-seal anim d1">敬邀<br>莅临</div>
+    <div class="outro-title anim d2">诚邀您拨冗莅临<br>共赴清谷私享之旅</div>
+    <div class="anim d2"><svg class="scroll-divider" width="260" height="14" viewBox="0 0 440 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 9H156" stroke="#C5A276" stroke-width="1.2" stroke-opacity="0.72"/><path d="M284 9H428" stroke="#C5A276" stroke-width="1.2" stroke-opacity="0.72"/><circle cx="10" cy="9" r="2.4" fill="#C5A276" fill-opacity="0.78"/><circle cx="430" cy="9" r="2.4" fill="#C5A276" fill-opacity="0.78"/><path d="M164 9C172 3 182 3 190 9C198 15 208 15 216 9C220 6 220 12 224 9C232 3 242 3 250 9C258 15 268 15 276 9" stroke="#B68B56" stroke-width="1.6" stroke-linecap="round" fill="none"/><rect x="216.5" y="5.5" width="7" height="7" transform="rotate(45 220 9)" fill="#B68B56" fill-opacity="0.25" stroke="#B68B56" stroke-width="1.3"/></svg></div>
+
+    <div class="info-card anim d3">
+      <div class="ic-row">
+        <span class="ic-lbl">活动时间与集合发车</span>
+        <span class="ic-val">2027年1月6日（周三）09:30 — 13:40</span>
+        <span class="ic-sub">请于 09:30 前在招商银行杭州解放支行门口集合，大巴准点发车</span>
+      </div>
+      <div class="ic-row">
+        <span class="ic-lbl">活动地点</span>
+        <span class="ic-val">泰康之家·大清谷 &amp; 小清谷餐厅</span>
+        <span class="ic-sub">杭州市西湖区清谷路333号（西湖龙坞茶谷）</span>
+        <div>
+          <button class="copy-btn" id="copyAddrBtn" type="button">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyBtnText">一键复制园区地址</span>
+          </button>
+          <div class="addr-manual-box" id="addrManualBox">
+            <input class="addr-manual-input" id="addrManualInput" type="text" readonly value="杭州市西湖区清谷路333号（泰康之家·大清谷）" aria-label="园区地址">
+            <div class="nojs-tip">当前预览窗口暂不支持脚本交互，可长按上方地址复制，或在浏览器/微信正式链接中体验音乐与一键复制</div>
+          </div>
+        </div>
+      </div>
+      <div class="ic-row">
+        <span class="ic-lbl">出行温馨提示</span>
+        <span class="ic-sub">冬日茶谷微凉，建议穿着保暖衣物与舒适平底鞋，便于轻松漫步游园。</span>
+      </div>
+    </div>
+
+    <div class="rm-card anim d4">
+      <div class="rm-tag">贵宾席位确认</div>
+      <div class="rm-txt">席位有限，敬请提前预约确认<br>详情及报名请联系您的招商银行专属理财经理</div>
+    </div>
+
+    <div class="outro-foot anim d5">泰康人寿浙江分公司 · 招商银行解放支行 敬邀</div>
+  </section>
+
+</main>
+
+<script>
+(function() {
+  document.documentElement.classList.add('js-anim');
+
+  const stage = document.getElementById('stage');
+  const backdrop = document.getElementById('stageBackdrop');
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const dots = Array.from(document.querySelectorAll('.nav-dot'));
+  const swipeHint = document.getElementById('swipeHint');
+  const pcPrev = document.getElementById('pcPrev');
+  const pcNext = document.getElementById('pcNext');
+  const pcPageNum = document.getElementById('pcPageNum');
+  const bgm = document.getElementById('bgm');
+  const musicBtn = document.getElementById('musicBtn');
+  const copyBtn = document.getElementById('copyAddrBtn');
+  const toast = document.getElementById('toast');
+
+  let cur = 0;
+  let wheelLock = false;
+  let wheelAccum = 0;
+  let wheelTimer = null;
+  let userMuted = false;
+  let toastTimer = null;
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
+  }
+
+  function syncActiveUI(idx) {
+    if (idx < 0 || idx >= slides.length) return;
+    cur = idx;
+    slides.forEach((s, i) => {
+      s.classList.toggle('active', i === idx);
+      if (i === idx) s.classList.add('visible');
+    });
+    dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+    stage.setAttribute('data-page', String(cur));
+    backdrop.setAttribute('data-page', String(cur));
+    swipeHint.classList.toggle('hidden', cur === slides.length - 1);
+    if (pcPageNum) pcPageNum.textContent = (cur + 1) + ' / ' + slides.length;
+    if (pcPrev) pcPrev.disabled = (cur === 0);
+    if (pcNext) pcNext.disabled = (cur === slides.length - 1);
+  }
+
+  function goTo(idx, instant) {
+    const target = Math.max(0, Math.min(slides.length - 1, idx));
+    syncActiveUI(target);
+    const top = slides[target].offsetTop;
+    window.scrollTo({ top: top, behavior: instant ? 'auto' : 'smooth' });
+  }
+  window.__goToSlide = (idx) => goTo(idx, false);
+
+  // Sync active page and entrance reveal with native scroll (touch / scrollbar / wheel)
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        const idx = Number(entry.target.dataset.idx);
+        if (entry.intersectionRatio >= 0.18) {
+          entry.target.classList.add('visible');
+        } else if (entry.intersectionRatio === 0 && idx !== cur) {
+          entry.target.classList.remove('visible');
+        }
+      });
+    }, { threshold: [0, 0.18, 0.55] });
+    slides.forEach(s => io.observe(s));
+  } else {
+    slides.forEach(s => s.classList.add('visible'));
+  }
+
+  let scrollRaf = null;
+  function updatePageFromScroll() {
+    scrollRaf = null;
+    const mid = window.scrollY + window.innerHeight * 0.5;
+    let best = 0;
+    let bestDist = Infinity;
+    for (let i = 0; i < slides.length; i++) {
+      const center = slides[i].offsetTop + slides[i].offsetHeight * 0.5;
+      const dist = Math.abs(center - mid);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = i;
+      }
+    }
+    if (best !== cur) syncActiveUI(best);
+  }
+  window.addEventListener('scroll', () => {
+    if (!scrollRaf) scrollRaf = requestAnimationFrame(updatePageFromScroll);
+  }, { passive: true });
+
+  // Global Mouse Wheel & Precision Trackpad support (works anywhere on screen, including side margins)
+  window.addEventListener('wheel', (e) => {
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    const curSlide = slides[cur];
+    const rect = curSlide.getBoundingClientRect();
+    // If current slide is taller than viewport, allow native inner scroll first
+    if (e.deltaY > 0 && rect.bottom > window.innerHeight + 8) return;
+    if (e.deltaY < 0 && rect.top < -8) return;
+
+    e.preventDefault();
+    if (wheelLock) return;
+
+    wheelAccum += e.deltaY;
+    clearTimeout(wheelTimer);
+    wheelTimer = setTimeout(() => { wheelAccum = 0; }, 160);
+
+    if (Math.abs(wheelAccum) >= 16) {
+      const dir = wheelAccum > 0 ? 1 : -1;
+      wheelAccum = 0;
+      const next = cur + dir;
+      if (next >= 0 && next < slides.length) {
+        wheelLock = true;
+        goTo(next, false);
+        setTimeout(() => { wheelLock = false; }, 560);
+      }
+    }
+  }, { passive: false });
+
+  // Desktop mouse click-and-drag support (lets PC users drag vertically like a phone)
+  let dragStartY = 0;
+  let dragging = false;
+  window.addEventListener('mousedown', (e) => {
+    if (e.button !== 0) return;
+    if (e.target.closest('button, a, input, textarea, .ic-val, .ic-sub')) return;
+    dragging = true;
+    dragStartY = e.clientY;
+  });
+  window.addEventListener('mouseup', (e) => {
+    if (!dragging) return;
+    dragging = false;
+    const dy = e.clientY - dragStartY;
+    if (Math.abs(dy) >= 48) {
+      if (dy < 0) goTo(cur + 1, false);
+      else goTo(cur - 1, false);
+    }
+  });
+
+  // Mobile short-swipe snap assist (keeps 100% native finger-following scroll, prevents mandatory-snap bounce-back on gentle swipes)
+  let tStartY = 0, tStartX = 0, tStartPage = 0, tActive = false;
+  window.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1) return;
+    tActive = true;
+    tStartY = e.touches[0].clientY;
+    tStartX = e.touches[0].clientX;
+    tStartPage = cur;
+  }, { passive: true });
+  window.addEventListener('touchend', (e) => {
+    if (!tActive || !e.changedTouches.length) return;
+    tActive = false;
+    const dy = e.changedTouches[0].clientY - tStartY;
+    const dx = e.changedTouches[0].clientX - tStartX;
+    if (Math.abs(dy) >= 55 && Math.abs(dy) > Math.abs(dx) * 1.2) {
+      const target = tStartPage + (dy < 0 ? 1 : -1);
+      if (target >= 0 && target < slides.length) {
+        goTo(target, false);
+      }
+    }
+  }, { passive: true });
+
+  // Keyboard support
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
+      e.preventDefault();
+      goTo(cur + 1, false);
+    } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+      e.preventDefault();
+      goTo(cur - 1, false);
+    }
+  });
+
+  // Click navigation controls
+  dots.forEach(d => d.addEventListener('click', () => goTo(Number(d.dataset.idx), false)));
+  swipeHint.addEventListener('click', () => goTo(cur + 1, false));
+  if (pcPrev) pcPrev.addEventListener('click', () => goTo(cur - 1, false));
+  if (pcNext) pcNext.addEventListener('click', () => goTo(cur + 1, false));
+
+  // Audio playback with zero touch/click race condition + Blob/WebAudio iOS Safari support
+  let isPlaying = false;
+  let musicToggleLock = false;
+  let audioCtx = null;
+  let webAudioBuffer = null;
+  let webAudioSource = null;
+  let webAudioGain = null;
+  let rawAudioBytes = null;
+
+  // Convert large inline data:audio/mpeg URI to Blob URL (much better compatibility on iOS Safari & mobile WebViews)
+  (function prepareAudioSource() {
+    const srcAttr = bgm.getAttribute('src') || '';
+    if (srcAttr.startsWith('data:audio/')) {
+      try {
+        const idx = srcAttr.indexOf('base64,');
+        if (idx !== -1) {
+          const bin = atob(srcAttr.slice(idx + 7));
+          const bytes = new Uint8Array(bin.length);
+          for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          rawAudioBytes = bytes.buffer;
+          const blobUrl = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+          bgm.src = blobUrl;
+          bgm.load();
+        }
+      } catch (_) {}
+    }
+  })();
+
+  function updateMusicUI(playing) {
+    isPlaying = playing;
+    musicBtn.classList.toggle('playing', playing);
+    musicBtn.classList.toggle('paused', !playing);
+    musicBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+  }
+
+  function stopWebAudio() {
+    if (webAudioSource) {
+      try { webAudioSource.stop(); } catch (_) {}
+      try { webAudioSource.disconnect(); } catch (_) {}
+      webAudioSource = null;
+    }
+    if (audioCtx && audioCtx.state === 'running') {
+      audioCtx.suspend().catch(() => {});
+    }
+  }
+
+  function playViaWebAudio() {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx || !rawAudioBytes) return Promise.reject();
+    if (!audioCtx) audioCtx = new Ctx();
+    return audioCtx.resume().then(() => {
+      if (webAudioBuffer) return webAudioBuffer;
+      return new Promise((resolve, reject) => {
+        const copy = rawAudioBytes.slice(0);
+        const res = audioCtx.decodeAudioData(copy, (buf) => {
+          webAudioBuffer = buf;
+          resolve(buf);
+        }, reject);
+        if (res && res.then) res.then((buf) => { webAudioBuffer = buf; resolve(buf); }, reject);
+      });
+    }).then((buf) => {
+      stopWebAudio();
+      if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+      const src = audioCtx.createBufferSource();
+      const gain = audioCtx.createGain();
+      src.buffer = buf;
+      src.loop = true;
+      gain.gain.value = 0.68;
+      src.connect(gain);
+      gain.connect(audioCtx.destination);
+      src.start(0);
+      webAudioSource = src;
+      webAudioGain = gain;
+      updateMusicUI(true);
+    });
+  }
+
+  function startMusic(showFeedback) {
+    userMuted = false;
+    bgm.muted = false;
+    bgm.volume = 0.68;
+    const p = bgm.play();
+    if (p && p.then) {
+      return p.then(() => {
+        updateMusicUI(true);
+        if (showFeedback) showToast('冬日钢琴伴奏已开启');
+      }).catch(() => {
+        return playViaWebAudio().then(() => {
+          if (showFeedback) showToast('冬日钢琴伴奏已开启');
+        }).catch(() => {
+          updateMusicUI(false);
+        });
+      });
+    } else {
+      updateMusicUI(!bgm.paused);
+      return Promise.resolve();
+    }
+  }
+
+  function stopMusic(showFeedback) {
+    userMuted = true;
+    try { bgm.pause(); } catch (_) {}
+    stopWebAudio();
+    updateMusicUI(false);
+    if (showFeedback) showToast('背景音乐已静音');
+  }
+
+  function cleanupFirstAutoPlay() {
+    document.removeEventListener('touchstart', onFirstInteraction);
+    document.removeEventListener('click', onFirstInteraction);
+  }
+
+  function onFirstInteraction(e) {
+    // Critical: never steal the user's tap on the music button itself!
+    if (e && e.target && e.target.closest && e.target.closest('#musicBtn')) return;
+    cleanupFirstAutoPlay();
+    if (!userMuted && !isPlaying) startMusic(false);
+  }
+
+  musicBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (musicToggleLock) return;
+    musicToggleLock = true;
+    setTimeout(() => { musicToggleLock = false; }, 180);
+    cleanupFirstAutoPlay();
+    if (isPlaying || !bgm.paused) {
+      stopMusic(true);
+    } else {
+      startMusic(true);
+    }
+  });
+
+  bgm.addEventListener('play', () => updateMusicUI(true));
+  bgm.addEventListener('pause', () => {
+    if (!webAudioSource) updateMusicUI(false);
+  });
+
+  document.addEventListener('WeixinJSBridgeReady', () => {
+    if (!userMuted && !isPlaying) startMusic(false);
+  }, false);
+  window.addEventListener('load', () => {
+    if (!userMuted && !isPlaying) startMusic(false);
+  });
+  document.addEventListener('touchstart', onFirstInteraction, { passive: true });
+  document.addEventListener('click', onFirstInteraction);
+
+  // Copy address button (multi-layer bulletproof copy for HTTPS, file://, iOS Safari, WeChat & WebViews)
+  const copyBtnText = document.getElementById('copyBtnText');
+  const addrManualBox = document.getElementById('addrManualBox');
+  const addrManualInput = document.getElementById('addrManualInput');
+
+  function markCopied() {
+    copyBtn.classList.add('copied');
+    if (copyBtnText) copyBtnText.textContent = '✓ 已复制园区地址';
+    showToast('已复制地址：杭州市西湖区清谷路333号');
+    setTimeout(() => {
+      copyBtn.classList.remove('copied');
+      if (copyBtnText) copyBtnText.textContent = '一键复制园区地址';
+    }, 2400);
+  }
+
+  function execCopyFallback(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:50%;left:50%;width:1px;height:1px;padding:0;margin:0;border:0;outline:none;background:transparent;opacity:0.01;font-size:16px;user-select:text;-webkit-user-select:text;';
+    document.body.appendChild(ta);
+
+    let ok = false;
+    try {
+      const isIOS = /iPad|iPhone|iPod/i.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (isIOS) {
+        ta.contentEditable = 'true';
+        ta.readOnly = false;
+        const range = document.createRange();
+        range.selectNodeContents(ta);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        ta.setSelectionRange(0, text.length);
+      } else {
+        ta.focus({ preventScroll: true });
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+      }
+      ok = document.execCommand('copy');
+    } catch (_) {
+      ok = false;
+    }
+    try {
+      const sel = window.getSelection();
+      if (sel) sel.removeAllRanges();
+    } catch (_) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function showManualCopyFallback() {
+    if (addrManualBox && addrManualInput) {
+      addrManualBox.classList.add('show');
+      addrManualInput.focus({ preventScroll: true });
+      addrManualInput.select();
+      try { addrManualInput.setSelectionRange(0, addrManualInput.value.length); } catch (_) {}
+    }
+    showToast('当前环境限制自动复制，已为您选中上方地址，长按或按 Ctrl+C 复制');
+  }
+
+  copyBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const addr = '杭州市西湖区清谷路333号（泰康之家·大清谷）';
+
+    // Non-secure contexts (file://, local preview WebViews) must run synchronous execCommand immediately inside click gesture
+    if (!window.isSecureContext || !navigator.clipboard || !navigator.clipboard.writeText) {
+      if (execCopyFallback(addr)) {
+        markCopied();
+      } else {
+        showManualCopyFallback();
+      }
+      return;
+    }
+
+    // Secure contexts (HTTPS / localhost): try Clipboard API first, fall back to execCommand + manual box on rejection
+    navigator.clipboard.writeText(addr).then(() => {
+      markCopied();
+    }).catch(() => {
+      if (execCopyFallback(addr)) {
+        markCopied();
+      } else {
+        showManualCopyFallback();
+      }
+    });
+  });
+
+  // Subtle Song-dynasty drifting plum petals & champagne gold dust
+  const canvas = document.getElementById('petalCanvas');
+  const ctx = canvas.getContext('2d');
+  let W = 0, H = 0;
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = backdrop.clientWidth; H = backdrop.clientHeight;
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const petals = Array.from({ length: 14 }, (_, i) => ({
+    x: (i * 73) % 420,
+    y: (i * 119) % 820,
+    r: 2.6 + (i % 4) * 1.15,
+    vy: 0.25 + (i % 5) * 0.08,
+    vx: -0.18 - (i % 3) * 0.08,
+    ang: i * 0.7,
+    va: 0.008 + (i % 3) * 0.004,
+    isPetal: i % 3 !== 0,
+    alpha: 0.22 + (i % 4) * 0.09
+  }));
+
+  function tick() {
+    ctx.clearRect(0, 0, W, H);
+    for (const p of petals) {
+      p.y += p.vy;
+      p.x += p.vx + Math.sin(p.y * 0.014 + p.ang) * 0.22;
+      p.ang += p.va;
+      if (p.y > H + 12) { p.y = -12; p.x = Math.random() * W; }
+      if (p.x < -12) p.x = W + 12;
+
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.ang);
+      ctx.globalAlpha = p.alpha;
+      if (p.isPetal) {
+        ctx.fillStyle = '#D98674';
+        ctx.beginPath();
+        ctx.ellipse(0, 0, p.r * 1.45, p.r * 0.8, 0, 0, Math.PI * 2);
+        ctx.fill();
+      } else {
+        ctx.fillStyle = '#C99F61';
+        ctx.beginPath();
+        ctx.arc(0, 0, p.r * 0.55, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
