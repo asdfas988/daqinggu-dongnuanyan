@@ -181,15 +181,15 @@
   <div class="hd">
     <h1>泰康之家·大清谷 实景风貌宣传片</h1>
     <div class="badge-row">
-      <span class="badge">丝滑无卡顿升级版</span>
+      <span class="badge">定制大气封面 · 丝滑无卡顿</span>
       <span class="badge">微信原生可播 H.264 Baseline</span>
       <span class="badge">36 秒 · 钢琴原声</span>
     </div>
   </div>
 
   <div class="vid-box">
-    <video id="vid" controls playsinline webkit-playsinline preload="metadata" poster="video_poster_v2.jpg">
-      <source src="daqinggu_promo_v2.mp4" type="video/mp4">
+    <video id="vid" controls playsinline webkit-playsinline preload="metadata" poster="video_poster_v3.jpg">
+      <source src="daqinggu_promo_v3.mp4" type="video/mp4">
     </video>
   </div>
 
@@ -200,13 +200,13 @@
   <div id="statusTxt" class="status-txt">支持苹果 Safari 一键「存储视频」进相册 · 安卓/电脑直接保存 MP4</div>
 
   <div class="dl-grid">
-    <a class="dl-card" href="daqinggu_promo_v2.mp4" download="Daqinggu_Promo_HD.mp4">
+    <a class="dl-card" href="daqinggu_promo_v3.mp4" download="Daqinggu_Promo_HD_v3.mp4">
       <strong>1080P 高清原画版</strong>
-      <span>约 11.3 MB · 直接下载 .mp4</span>
+      <span>约 11.6 MB · 直接下载 .mp4</span>
     </a>
-    <a class="dl-card" href="daqinggu_wechat_720p.mp4" download="Daqinggu_WeChat_720p.mp4">
+    <a class="dl-card" href="daqinggu_wechat_720p_v3.mp4" download="Daqinggu_WeChat_720p_v3.mp4">
       <strong>720P 微信极速兼容版</strong>
-      <span>约 7.2 MB · 秒下秒发 .mp4</span>
+      <span>约 7.4 MB · 秒下秒发 .mp4</span>
     </a>
   </div>
 
@@ -238,8 +238,8 @@
     wxBanner.classList.add('show');
   }
 
-  var VIDEO_URL = 'daqinggu_promo_v2.mp4';
-  var FILE_NAME = 'Daqinggu_Promo_HD.mp4';
+  var VIDEO_URL = 'daqinggu_promo_v3.mp4';
+  var FILE_NAME = 'Daqinggu_Promo_HD_v3.mp4';
   var cachedFile = null;
   var loading = false;
 
@@ -283,7 +283,7 @@
       }
       var url = URL.createObjectURL(cachedFile);
       triggerAnchorDownload(url);
-      statusTxt.textContent = '✓ 已开始保存 Daqinggu_Promo_HD.mp4';
+      statusTxt.textContent = '✓ 已开始保存 Daqinggu_Promo_HD_v3.mp4';
       return;
     }
 
@@ -362,7 +362,7 @@
         triggerAnchorDownload(dlUrl);
         saveBtn.classList.add('ready');
         saveBtnText.textContent = '✓ 已触发下载（可点此重新保存）';
-        statusTxt.textContent = '✓ 已保存 Daqinggu_Promo_HD.mp4，请在微信聊天框「+ → 相册」发送';
+        statusTxt.textContent = '✓ 已保存 Daqinggu_Promo_HD_v3.mp4，请在微信聊天框「+ → 相册」发送';
       }
     } catch (e) {
       loading = false;
