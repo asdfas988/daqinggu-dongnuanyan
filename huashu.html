@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>1月6日大清谷私享会 · 邀约话术一键复制</title>
+<style>
+  :root {
+    --bg: #F5EFE6;
+    --card: #FFFDF9;
+    --red: #9E2B22;
+    --red-dark: #7A1F19;
+    --brown: #4A301B;
+    --muted: #7C6653;
+    --gold: #C29A67;
+    --line: rgba(193, 156, 108, 0.38);
+    --green: #1E7A46;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    background: var(--bg);
+    color: var(--brown);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 14px 14px 48px;
+  }
+
+  /* Header */
+  .hero {
+    background: linear-gradient(135deg, #7A1F19 0%, #9E2B22 60%, #83211B 100%);
+    color: #FFF9F0;
+    border-radius: 16px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 8px 22px rgba(122, 31, 25, 0.20);
+    margin-bottom: 14px;
+    position: relative;
+  }
+  .hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .hero-kicker {
+    font-size: 11.5px;
+    color: #F3D9B1;
+    letter-spacing: 0.1em;
+  }
+  .hero-warn {
+    font-size: 10.5px;
+    color: #FFF5E4;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(243, 217, 177, 0.42);
+    padding: 2px 9px;
+    border-radius: 99px;
+    white-space: nowrap;
+  }
+  .hero h1 {
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.35;
+    margin-bottom: 10px;
+  }
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(243, 217, 177, 0.35);
+    font-size: 11.5px;
+    color: #FFF3DE;
+  }
+  .hero-meta span {
+    background: rgba(58, 14, 10, 0.28);
+    padding: 3px 9px;
+    border-radius: 6px;
+  }
+
+  /* Custom Salutation Bar */
+  .name-bar {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 12px rgba(74, 48, 27, 0.05);
+  }
+  .name-lbl {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .name-lbl small {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 11px;
+  }
+  .name-input-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .name-input {
+    flex: 1;
+    height: 38px;
+    padding: 0 12px;
+    font-size: 14px;
+    color: var(--brown);
+    background: #FAF5EC;
+    border: 1px solid rgba(193, 156, 108, 0.55);
+    border-radius: 9px;
+    outline: none;
+  }
+  .name-input:focus {
+    border-color: var(--red);
+    background: #FFFFFF;
+  }
+  .clear-btn {
+    height: 38px;
+    padding: 0 12px;
+    font-size: 12.5px;
+    color: var(--muted);
+    background: #F2EAE0;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .chip {
+    font-size: 11.5px;
+    color: #6B492B;
+    background: #F7F0E4;
+    border: 1px solid rgba(193, 156, 108, 0.42);
+    padding: 3px 10px;
+    border-radius: 99px;
+    cursor: pointer;
+  }
+  .chip:active { background: #EADCC6; }
+
+  /* Section Title */
+  .sec-hd {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 18px 2px 10px;
+  }
+  .sec-hd h2 {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #54331A;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .sec-hd h2::before {
+    content: "";
+    width: 4px;
+    height: 15px;
+    border-radius: 99px;
+    background: var(--red);
+    display: inline-block;
+  }
+  .sec-sub {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+
+  /* Script Cards */
+  .tpl-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 15px 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 5px 14px rgba(74, 48, 27, 0.05);
+  }
+  .tpl-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .tpl-badge {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: var(--red);
+    padding: 3px 10px;
+    border-radius: 6px;
+  }
+  .tpl-badge.warm { background: #8A5D36; }
+  .tpl-badge.slate { background: #644A36; }
+  .tpl-hint {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .tpl-body {
+    background: #FAF6EE;
+    border: 1px solid rgba(193, 156, 108, 0.28);
+    border-radius: 10px;
+    padding: 12px 13px;
+    font-size: 13.8px;
+    line-height: 1.72;
+    color: #3D2B1D;
+    white-space: pre-wrap;
+    word-break: break-word;
+    user-select: text;
+    -webkit-user-select: text;
+    margin-bottom: 11px;
+  }
+  .copy-btn {
+    width: 100%;
+    height: 42px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #9E2B22 0%, #832018 100%);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(158, 43, 34, 0.22);
+    transition: transform 0.15s ease, background 0.2s ease;
+  }
+  .copy-btn:active { transform: scale(0.98); }
+  .copy-btn.secondary {
+    background: #F6EFE3;
+    color: #7A231B;
+    border: 1.2px solid rgba(158, 43, 34, 0.42);
+    box-shadow: none;
+    height: 38px;
+    font-size: 13px;
+  }
+  .copy-btn.copied {
+    background: linear-gradient(135deg, #1E7A46 0%, #176238 100%) !important;
+    color: #FFFFFF !important;
+    border-color: transparent !important;
+  }
+
+  /* Compact Objection Cards */
+  .qa-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+  }
+  .qa-q {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--red);
+    margin-bottom: 6px;
+  }
+  .qa-a {
+    font-size: 13px;
+    line-height: 1.65;
+    color: #463222;
+    margin-bottom: 9px;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+  .mini-copy {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 13px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--red);
+    background: rgba(158, 43, 34, 0.07);
+    border: 1px solid rgba(158, 43, 34, 0.30);
+    border-radius: 99px;
+    cursor: pointer;
+  }
+  .mini-copy.copied {
+    background: var(--green);
+    border-color: var(--green);
+    color: #FFFFFF;
+  }
+
+  /* Poster + H5 Link Box */
+  .media-box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px;
+    text-align: center;
+  }
+  .h5-link-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .h5-link-btn {
+    flex: 1;
+    height: 40px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    border: 1px solid rgba(182, 139, 84, 0.55);
+    background: #F9F2E7;
+    color: #5C3A1E;
+  }
+  .poster-preview {
+    width: 100%;
+    max-width: 340px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    display: block;
+    margin: 0 auto 8px;
+  }
+  .poster-tip {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 28px;
+    transform: translateX(-50%) translateY(14px);
+    background: rgba(45, 30, 18, 0.94);
+    color: #FFF8EC;
+    font-size: 13px;
+    padding: 9px 20px;
+    border-radius: 99px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.25s ease;
+    z-index: 99;
+    width: max-content;
+    max-width: calc(100% - 32px);
+    text-align: center;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div class="hero-kicker">招行解放支行 · 理财经理邀约工具</div>
+      <div class="hero-warn">内部工具 · 勿直接转本页</div>
+    </div>
+    <h1>1月6日（下周三）大清谷私享会 · 话术一键复制</h1>
+    <div class="hero-meta">
+      <span>09:30 发车 — 13:40 返行</span>
+      <span>65岁以下 · AUM 50万+</span>
+      <span>全行约 12 席 · 专车 + 冬暖桌宴</span>
+    </div>
+  </header>
+
+  <!-- Optional Live Client Name Customizer -->
+  <section class="name-bar">
+    <div class="name-lbl">
+      <span>快捷替换客户称呼</span>
+      <small>填姓氏后，下方所有话术自动同步更新</small>
+    </div>
+    <div class="name-input-row">
+      <input class="name-input" id="clientName" type="text" placeholder="输入称呼（如：王总、陈姐），不填默认 X总/X姐" autocomplete="off">
+      <button class="clear-btn" id="clearName" type="button">重置</button>
+    </div>
+    <div class="chips" id="quickChips">
+      <button class="chip" type="button" data-val="王总">王总</button>
+      <button class="chip" type="button" data-val="张总">张总</button>
+      <button class="chip" type="button" data-val="陈姐">陈姐</button>
+      <button class="chip" type="button" data-val="李姐">李姐</button>
+      <button class="chip" type="button" data-val="刘阿姨">刘阿姨</button>
+    </div>
+  </section>
+
+  <!-- Section 1: WeChat One-Click Copy Templates -->
+  <div class="sec-hd">
+    <h2>微信速发模板</h2>
+    <span class="sec-sub">复制后紧跟「单页中式请柬图」发客户</span>
+  </div>
+
+  <article class="tpl-card">
+    <div class="tpl-top">
+      <span class="tpl-badge">模板 A · 熟客通用轻游版</span>
+      <span class="tpl-hint">最推荐 · 自然低推销感</span>
+    </div>
+    <div class="tpl-body" data-tpl="wx_a"></div>
+    <button class="copy-btn" type="button" data-copy="wx_a">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span>一键复制「熟客通用版」话术</span>
+    </button>
+  </article>
+
+  <article class="tpl-card">
+    <div class="tpl-top">
+      <span class="tpl-badge warm">模板 B · 三甲绿通 / 养老关注版</span>
+      <span class="tpl-hint">适合 45–65 岁健康关注客群</span>
+    </div>
+    <div class="tpl-body" data-tpl="wx_b"></div>
+    <button class="copy-btn" type="button" data-copy="wx_b">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span>一键复制「绿通养老版」话术</span>
+    </button>
+  </article>
+
+  <article class="tpl-card">
+    <div class="tpl-top">
+      <span class="tpl-badge slate">模板 C · 定存 / 理财到期客群版</span>
+      <span class="tpl-hint">适合近期有 10万+ 资金到期客户</span>
+    </div>
+    <div class="tpl-body" data-tpl="wx_c"></div>
+    <button class="copy-btn" type="button" data-copy="wx_c">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span>一键复制「到期资金版」话术</span>
+    </button>
+  </article>
+
+  <article class="tpl-card">
+    <div class="tpl-top">
+      <span class="tpl-badge warm">模板 D · 挂电话后发请柬补发短句</span>
+      <span class="tpl-hint">电话口头约好后发微信用</span>
+    </div>
+    <div class="tpl-body" data-tpl="wx_d"></div>
+    <button class="copy-btn secondary" type="button" data-copy="wx_d">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span>一键复制挂机补发短句</span>
+    </button>
+  </article>
+
+  <!-- Section 2: Phone 30s Script -->
+  <div class="sec-hd">
+    <h2>电话 / 面谈 30 秒口头话术</h2>
+    <span class="sec-sub">拨号前瞄一眼，自然顺口</span>
+  </div>
+
+  <article class="tpl-card">
+    <div class="tpl-body" data-tpl="phone"></div>
+    <button class="copy-btn secondary" type="button" data-copy="phone">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span>一键复制电话话术</span>
+    </button>
+  </article>
+
+  <!-- Section 3: 3 Common Objections -->
+  <div class="sec-hd">
+    <h2>客户常见 3 大顾虑 · 快捷回复</h2>
+    <span class="sec-sub">微信被问到直接点复制</span>
+  </div>
+
+  <div class="qa-card">
+    <div class="qa-q">问：“是不是去听卖保险的？我不想被强行推销。”</div>
+    <div class="qa-a" data-tpl="qa_1"></div>
+    <button class="mini-copy" type="button" data-copy="qa_1">一键复制回复</button>
+  </div>
+
+  <div class="qa-card">
+    <div class="qa-q">问：“大冬天会不会太冷、太远，折腾一整天？”</div>
+    <div class="qa-a" data-tpl="qa_2"></div>
+    <button class="mini-copy" type="button" data-copy="qa_2">一键复制回复</button>
+  </div>
+
+  <div class="qa-card">
+    <div class="qa-q">问：“我能带老伴 / 闺蜜朋友一起去吗？”</div>
+    <div class="qa-a" data-tpl="qa_3"></div>
+    <button class="mini-copy" type="button" data-copy="qa_3">一键复制回复</button>
+  </div>
+
+  <!-- Section 4: Ready-to-save Invitation Card & Customer H5 Link -->
+  <div class="sec-hd">
+    <h2>配套发客户的请柬与动态链接</h2>
+    <span class="sec-sub">长按保存请柬配话术发客户</span>
+  </div>
+
+  <section class="media-box">
+    <div class="h5-link-row">
+      <a class="h5-link-btn" href="./" target="_blank" rel="noopener">预览 5 页动态邀请函</a>
+      <button class="h5-link-btn" id="copyH5UrlBtn" type="button">复制动态邀请函链接</button>
+    </div>
+    <img class="poster-preview" src="qingjian.jpg" alt="1月6日大清谷正式中式请柬印章版">
+    <div class="poster-tip">长按上方中式请柬保存到相册，发完话术紧跟此图发给客户（客户长按红印章即可打开有声动态邀请函）</div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast">已复制，可直接粘贴发送微信</div>
+
+<script>
+(function() {
+  const TEMPLATES = {
+    wx_a: `{NAME}您好！年底天冷，跟您分享个特别舒服的小活动～下周三（1月6日）上午，我们解放支行包了专车，邀请十几位贵宾去西湖龙坞的「泰康之家·大清谷」逛一逛，中午就在旁边小清谷餐厅吃一顿热乎的「清谷冬暖宴」。
+
+行程只占半天，非常轻松，不耽误您下午安排：
+• 09:30 在咱们解放支行门口坐大巴出发，半小时直达，10:00 准点入园不用等；
+• 上午漫步隈研吾大师设计的茶山庭院和医养社区，餐前有半小时医养财富与三甲绿通的轻松分享；
+• 中午围桌品尝冬日浙味暖宴，下午 13:40 左右专车送回支行。
+
+这次全行名额不多，我第一时间想到您了！具体菜单和园区实景长按识别下面请柬右下角红色印章就能看，您看下周三上午方便的话，我先帮您预留席位？`,
+
+    wx_b: `{NAME}您好！之前听您提过平时挺关心家里三甲就医方便和未来养老环境的事，正好下周三（1月6日）上午，我们解放支行包车组织了十几位贵宾去西湖龙坞「泰康之家·大清谷」实地参观。那儿就在茶山里头，是日本建筑大师隈研吾设计的，自带医院和三甲绿通，平时不太好约。
+
+09:30 在咱们解放支行坐专车走，半小时直达、10点准点入园，中午在旁边小清谷餐厅吃顿热乎的「清谷冬暖宴」，13:40 左右就送回支行，半天时间很轻松。餐前也有半小时顺便了解一下最新的三甲就医绿通和稳健配置。下面电子请柬长按右下角印章能看到菜单和实景，您看下周三上午有空一块去散散心不？`,
+
+    wx_c: `{NAME}您好！看您这边近期有笔资金快到期了，平时在微信里讲方案太干巴，正好下周三（1月6日）上午我们支行包了专车去西湖龙坞「泰康之家·大清谷」办冬日私享雅集，逛逛大师茶山庭院，中午吃顿小清谷的「清谷冬暖宴」。
+
+行程就半天（09:30 支行发车，13:40 返行），中间有半小时私享茶叙，刚好带您一起了解下明年稳健资金怎么锁定长期现金流，还能顺带配个三甲就医绿通权益，不耽误事儿、就当冬日出来透透气吃顿暖饭。请柬放下面了，长按右下角印章能看全套行程和菜单，我帮您预留一席？`,
+
+    wx_d: `{NAME}，刚才电话里跟您说的下周三（1月6日）大清谷冬日私享会电子请柬发您啦！长按图片右下角红色印章就能看完整菜单、时间安排和大清谷实景，我这边先帮您记上席位，有变化随时微信告诉我～`,
+
+    phone: `{NAME}，问您个事儿——下周三（1月6号）上午您有安排吗？咱们解放支行包了辆大巴，带十几位老客户去西湖龙坞的大清谷逛一圈。那个园区是建筑大师隈研吾设计的，茶山溪谷环境特别雅致，十点开园咱们九点半从支行门口发车，过去半小时刚好直接进园，不用等。逛完园、餐前听半小时医养和三甲绿通的小分享，中午就在旁边小清谷餐厅吃顿热乎的清谷冬暖宴，一点四十就送回支行了，完全不耽误下午。全行名额就十来个，我先帮您把位子占上？待会儿微信把电子请柬发您看看实景和菜单！`,
+
+    qa_1: `您放一百个心，绝对不会硬推！这次主要是咱们解放支行年底答谢老客户，带大家实地看看杭州口碑挺好的大清谷茶山园区、吃顿小清谷热乎的冬暖宴。餐前也就半小时顺便科普下三甲绿通和稳健规划，听着有用咱们私下再聊，没兴趣就当免费逛园聚餐，轻轻松松的。`,
+
+    qa_2: `一点不折腾！大清谷就在西湖龙坞，从咱们解放支行坐专车过去也就半小时，9点半走、10点准点进园，中午吃完热乎的药王煲唐骨和十道浙味暖菜，1点40就回到支行了，就半天工夫，穿暖和点、换双舒服平底鞋就行。`,
+
+    qa_3: `当然欢迎！老伴或者平时也关注健康、稳健理财的好朋友（65岁以下）都很适合结伴逛园，您定好几位提前告诉我，我帮您把大巴座位和餐席一起预留好！`
+  };
+
+  const nameInput = document.getElementById('clientName');
+  const clearBtn = document.getElementById('clearName');
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
+
+  function currentName() {
+    const v = (nameInput.value || '').trim();
+    return v || 'X总/X姐';
+  }
+
+  function getRenderedText(key) {
+    return (TEMPLATES[key] || '').replaceAll('{NAME}', currentName());
+  }
+
+  function renderAll() {
+    document.querySelectorAll('[data-tpl]').forEach((el) => {
+      el.textContent = getRenderedText(el.dataset.tpl);
+    });
+  }
+  renderAll();
+
+  nameInput.addEventListener('input', renderAll);
+  clearBtn.addEventListener('click', () => {
+    nameInput.value = '';
+    renderAll();
+    showToast('已重置为默认称呼');
+  });
+  document.getElementById('quickChips').addEventListener('click', (e) => {
+    const btn = e.target.closest('.chip');
+    if (!btn) return;
+    nameInput.value = btn.dataset.val;
+    renderAll();
+    showToast('已将全部话术称呼切换为「' + btn.dataset.val + '」');
+  });
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+  }
+
+  function execCopyFallback(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:50%;left:50%;width:1px;height:1px;padding:0;margin:0;border:0;outline:none;background:transparent;opacity:0.01;font-size:16px;user-select:text;-webkit-user-select:text;';
+    document.body.appendChild(ta);
+    let ok = false;
+    try {
+      const isIOS = /iPad|iPhone|iPod/i.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (isIOS) {
+        ta.contentEditable = 'true';
+        ta.readOnly = false;
+        const range = document.createRange();
+        range.selectNodeContents(ta);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        ta.setSelectionRange(0, text.length);
+      } else {
+        ta.focus({ preventScroll: true });
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+      }
+      ok = document.execCommand('copy');
+    } catch (_) {
+      ok = false;
+    }
+    try {
+      const sel = window.getSelection();
+      if (sel) sel.removeAllRanges();
+    } catch (_) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyText(text, btn, successLabel) {
+    const origHtml = btn.dataset.origHtml || btn.innerHTML;
+    btn.dataset.origHtml = origHtml;
+
+    const onSuccess = () => {
+      btn.classList.add('copied');
+      btn.textContent = successLabel || '✓ 已复制！去微信粘贴即可';
+      showToast('已复制到剪贴板，去微信粘贴即可发送');
+      clearTimeout(btn._t);
+      btn._t = setTimeout(() => {
+        btn.classList.remove('copied');
+        btn.innerHTML = origHtml;
+      }, 2200);
+    };
+
+    const onFail = () => {
+      showToast('请长按上方文字全选复制');
+    };
+
+    if (!window.isSecureContext || !navigator.clipboard || !navigator.clipboard.writeText) {
+      if (execCopyFallback(text)) onSuccess();
+      else onFail();
+      return;
+    }
+
+    navigator.clipboard.writeText(text).then(onSuccess).catch(() => {
+      if (execCopyFallback(text)) onSuccess();
+      else onFail();
+    });
+  }
+
+  document.querySelectorAll('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const text = getRenderedText(btn.dataset.copy);
+      copyText(text, btn, '✓ 已复制话术，去微信粘贴即可');
+    });
+  });
+
+  document.getElementById('copyH5UrlBtn').addEventListener('click', function() {
+    copyText('https://asdfas988.github.io/daqinggu-dongnuanyan/', this, '✓ 已复制动态请柬链接');
+  });
+})();
+</script>
+</body>
+</html>
